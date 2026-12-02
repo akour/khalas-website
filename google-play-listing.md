@@ -1,77 +1,90 @@
 # Google Play listing — Khalas
 
-## App title
+Checked against the live listing on 2026-12-02.
 
-Khalas: ADHD Routines
-
-**Character count:** 21/30
+- Title: Khalas - Tame your ADHD
+- Package: `com.habibiapps.routines`
+- URL: https://play.google.com/store/apps/details?id=com.habibiapps.routines
+- Developer name on Google Play: Habibi @pps
+- Category: Productivity
+- Content rating: Everyone
+- Price: Free, with in-app purchases
+- Version: 1.0.1
+- Updated: 2026-08-18
+- Requires: Android 7.0 or later
 
 ## Short description
 
-Quiet ADHD routines. One small step at a time, without shame or pressure.
-
-**Character count:** 74/80
+Simple ADHD routines, gentle reminders, and progress without streak pressure.
 
 ## Full description
 
-Khalas is a quiet routine app built for ADHD.
+Khalas turns everyday routines into small chains of clear steps.
 
-A routine is a small chain of steps: wake up, drink water, take your meds, brush your teeth. Khalas shows you the chain and lets you tap each step as you do it.
+Wake up. Drink water. Take your meds. Brush your teeth.
 
-No bottomless lists. No punishment. Just the next step.
+See the whole routine, tap each step as you complete it, and focus only on what comes next.
 
-YOUR WHOLE DAY, ON ONE SCREEN
+BUILT FOR ADHD
 
-Today shows all of the routine chains for your day. Nothing important is buried. Nothing keeps scrolling forever.
+Long task lists can become another thing to manage. Khalas keeps the entire day visible and gives the next possible step your attention.
 
-ONE DECISION AT A TIME
+No bottomless lists. No pressure to be perfect. No punishment for coming back later.
 
-The next step you could do is the only one competing for your attention. Complete it, then move to the next.
+SMALL ROUTINES, CLEAR STEPS
 
-NO SHAME MECHANICS
+Create routines for different parts of your day. Add the steps in the order you want to complete them, then check them off one at a time.
 
-An unfinished day does not become a failure before the day is over. If you miss a day, nothing punishes you.
+TODAY
 
-STREAKS WITHOUT THE PRESSURE
+See today’s routines and how far you have progressed. The next step stands out while completed steps quietly move out of the way.
 
-You can see your streaks and history. Breaking a streak does not reset your progress or take anything away.
+ROUTINES
+
+Create, edit and reorder your routine chains. Start with a morning routine, a wind-down routine or something entirely your own.
+
+PROGRESS WITHOUT PRESSURE
+
+Review your recent activity through a simple history heatmap.
+
+Khalas can show streaks, but there is no streak to protect. Missing a day does not erase your progress or punish you.
 
 QUIET REMINDERS
 
-Choose one reminder time each day. The reminder is scheduled locally on your phone. Ignore it and nothing else happens.
+Choose one daily reminder at a time that works for you.
 
-SEE YOUR PROGRESS
+Reminders are scheduled locally on your phone. Ignore one and nothing else happens.
 
-The Progress screen gives you a clear history heatmap without turning your routines into a competition.
+CHOOSE HOW KHALAS FEELS
 
-MAKE ROUTINES YOURS
-
-Create a chain, add its steps, and edit it when life changes.
+Pick from warm, paper and dark appearance themes. Choose a neutral or encouraging reminder tone.
 
 PRIVATE BY DESIGN
 
 • No account or sign-up
-• Routine data stays locally on your device
+
 • No analytics or tracking
-• No ads
+
+• No advertisements
+
 • No cloud backend
-• Export your routines, steps, and logs whenever you choose
 
-FOUR SIMPLE SCREENS
+• Routine data stays locally on your device
 
-• Today — see and complete today’s chains
-• Routines — create and edit routines
-• Progress — review your history heatmap
-• Settings — manage the app and reminders
+• Export your routines, steps and logs whenever you choose
 
-FREE AND PREMIUM
+FREE PLAN
 
-The free tier includes two routines with up to four steps each and seven days of history.
+• 2 routines
 
-Premium unlocks unlimited routines, longer routines, and full history through a Google Play subscription.
+• Up to 4 steps in each routine
+
+• 7 days of history
+
+PREMIUM
+
+Premium unlocks unlimited routines, longer routine chains and your full history through a Google Play subscription.
 
 Khalas means “enough.”
 
-You do not need a perfect system. You need a clear next step.
-
-**Character count:** under 4,000 characters.
+You do not need a perfect system. You only need the next step.

@@ -1,0 +1,25 @@
+# Khalas - Tame your ADHD
+
+> Live Android productivity app by Habibi Apps. Simple ADHD routines, gentle reminders, and progress without streak pressure.
+
+Official name: Khalas - Tame your ADHD
+Package: com.habibiapps.routines
+Site: https://khalas.habibiapps.com/
+Install: https://play.google.com/store/apps/details?id=com.habibiapps.routines
+Publisher: Habibi Apps (https://habibiapps.com/#organization)
+Author: Ahmed Akour (https://habibiapps.com/about/#person)
+Google Play developer name: Habibi @pps
+
+Khalas turns everyday routines into small chains of steps. The free plan includes 2 routines, up to 4 steps each, and 7 days of history. Premium is a Google Play subscription for unlimited routines, longer chains, and full history. Routine data stays on the device. There is no account. Khalas means "enough."
+
+Checked against the Google Play listing on 2026-12-02: version 1.0.1, updated 2026-08-18, Android 7.0 or later, content rating Everyone, category Productivity.
+
+## Pages
+
+- [Home](https://khalas.habibiapps.com/): Product page for Khalas - Tame your ADHD.
+- [Google Play](https://play.google.com/store/apps/details?id=com.habibiapps.routines): Android install page.
+- [Privacy policy](https://khalas.habibiapps.com/privacy.html): What stays on the device, and how subscriptions are handled.
+- [Terms of service](https://khalas.habibiapps.com/terms.html): Terms for using Khalas.
+- [Support](https://khalas.habibiapps.com/support.html): Answers about install, sync, reminders, Premium, export, and privacy.
+- [Data deletion](https://khalas.habibiapps.com/data-deletion.html): How to delete local routine data.
+- [Habibi Apps](https://habibiapps.com/): Publisher.
