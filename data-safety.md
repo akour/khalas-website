@@ -20,7 +20,7 @@ This mapping is based only on the stated behaviour of package `com.habibiapps.ro
 
 \* RevenueCat and Google Play are service providers processing subscription information for app functionality. Google Play’s form generally does not count a transfer to a service provider as “sharing” when it is made under the developer’s instructions. Confirm that your RevenueCat agreement and implementation meet Play’s service-provider exception. If not, mark the relevant data types as shared.
 
-## Data types not collected by HabibiApps
+## Data types not collected by Habibi Apps
 
 Select **not collected** for:
 
